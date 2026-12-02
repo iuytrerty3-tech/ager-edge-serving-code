@@ -1,0 +1,42 @@
+{
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "seed": 2,
+  "epochs": 60,
+  "batch": 256,
+  "lr": 0.1,
+  "wd": 0.0005,
+  "exit_loss_w": [
+    0.5,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "split_seed": 1234,
+  "val_acc": [
+    0.489,
+    0.6602,
+    0.7292,
+    0.7428
+  ],
+  "test_acc": [
+    0.486,
+    0.656,
+    0.7314,
+    0.7361
+  ],
+  "params": 11316944,
+  "macs_per_exit": [
+    161165824,
+    291189248,
+    423309824,
+    555468800
+  ],
+  "train_time_s": 841.5978243350983,
+  "env": {
+    "python": "3.13.6",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU"
+  }
+}

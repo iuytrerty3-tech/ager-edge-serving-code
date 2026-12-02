@@ -1,0 +1,2984 @@
+{
+ "mbv2ee_cifar10_s0_gpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 0.8,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9312708333333334,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 4.1666666666666665e-05,
+   "n_configs": 219
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.9691,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9333333333333332,
+   "val_viol_s1": 0.0004583333333333334,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9691,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9291666666666666,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.004875,
+   "n_configs": 26
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.9691,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9291666666666666,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.004875,
+   "n_configs": 24
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.1515,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.93425,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.1515,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9296666666666668,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.005666666666666667,
+   "n_configs": 22
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 0.1515,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9296666666666668,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.005666666666666667,
+   "n_configs": 20
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9320416666666667,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0003333333333333333,
+   "n_configs": 15
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9327708333333334,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.00125,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9320416666666667,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0003333333333333333,
+   "n_configs": 15
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9316458333333334,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0013333333333333333,
+   "n_configs": 15
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9308333333333332,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.003375,
+   "n_configs": 15
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9317083333333334,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0015416666666666667,
+   "n_configs": 15
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9320833333333333,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0005,
+   "n_configs": 15
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9315000000000001,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0003333333333333333,
+   "n_configs": 15
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9283333333333332,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.003375,
+   "n_configs": 21
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9250833333333333,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 4
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9211666666666667,
+   "val_viol_s1": 0.0026666666666666666,
+   "val_viol_s3": 0.008458333333333333,
+   "n_configs": 4
+  }
+ },
+ "mbv2ee_cifar10_s2_gpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 0.8,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9290416666666667,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00016666666666666666,
+   "n_configs": 219
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.9691,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9297916666666667,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9275416666666665,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.002333333333333333,
+   "n_configs": 26
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9275416666666665,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.002333333333333333,
+   "n_configs": 24
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.1515,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9296666666666668,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.2799,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9274999999999999,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.0025,
+   "n_configs": 23
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 0.2799,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9274999999999999,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.0025,
+   "n_configs": 20
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9303541666666666,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00037500000000000006,
+   "n_configs": 15
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9308124999999999,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.0009583333333333335,
+   "n_configs": 15
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9301041666666667,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0010833333333333335,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9303541666666666,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00037500000000000006,
+   "n_configs": 15
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9305833333333333,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00025,
+   "n_configs": 15
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9292083333333334,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0033333333333333335,
+   "n_configs": 15
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9298958333333333,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00020833333333333335,
+   "n_configs": 15
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9306875,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0002916666666666667,
+   "n_configs": 15
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.7,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9280208333333332,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.001958333333333333,
+   "n_configs": 11
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9232916666666667,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 4
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9228333333333332,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.005666666666666667,
+   "n_configs": 4
+  }
+ },
+ "mbv2ee_cifar10_s1_gpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.995,
+    "beta": 0.8,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9297708333333334,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.0,
+   "n_configs": 219
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.929625,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9286041666666667,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.0019166666666666666,
+   "n_configs": 26
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9286041666666667,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.0019166666666666666,
+   "n_configs": 24
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.2157,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9297083333333332,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.2157,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9282291666666667,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.002833333333333333,
+   "n_configs": 23
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 0.2157,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9282291666666667,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.002833333333333333,
+   "n_configs": 20
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9300208333333333,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.0009583333333333333,
+   "n_configs": 15
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9344166666666668,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.000125,
+   "n_configs": 15
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9298125,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0007083333333333334,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9300208333333333,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.0009583333333333333,
+   "n_configs": 15
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.002,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9284166666666667,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.004833333333333334,
+   "n_configs": 15
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.002,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9284166666666667,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.004833333333333334,
+   "n_configs": 15
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9283541666666667,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0005833333333333334,
+   "n_configs": 15
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9306458333333333,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.000625,
+   "n_configs": 15
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.7,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9266875,
+   "val_viol_s1": 0.00125,
+   "val_viol_s3": 0.004916666666666666,
+   "n_configs": 22
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9236041666666667,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 4
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9194583333333334,
+   "val_viol_s1": 0.0026666666666666666,
+   "val_viol_s3": 0.008458333333333333,
+   "n_configs": 4
+  }
+ },
+ "mbv2ee_cifar10_s1_cpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.995,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9275833333333333,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.0025416666666666665,
+   "n_configs": 260
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9290416666666667,
+   "val_viol_s1": 0.0008333333333333332,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.8915,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9227916666666668,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.01,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.9243333333333333,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.009958333333333333,
+   "n_configs": 35
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.2157,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.929125,
+   "val_viol_s1": 0.0009999999999999998,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 0.4726,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9200208333333334,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.009666666666666665,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.2157,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9248333333333333,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.0085,
+   "n_configs": 41
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9254166666666667,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.006666666666666667,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9269583333333333,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.0062499999999999995,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9269583333333333,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.0062499999999999995,
+   "n_configs": 20
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9314166666666667,
+   "val_viol_s1": 0.0005416666666666668,
+   "val_viol_s3": 0.006375,
+   "n_configs": 21
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9259583333333333,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.0053750000000000004,
+   "n_configs": 19
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9260833333333333,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.007458333333333333,
+   "n_configs": 26
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.927625,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.005833333333333334,
+   "n_configs": 20
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.002,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.92575,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.007666666666666666,
+   "n_configs": 31
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.0,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.9239583333333333,
+   "val_viol_s1": 0.0007916666666666666,
+   "val_viol_s3": 0.007583333333333333,
+   "n_configs": 45
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.9177708333333333,
+   "val_viol_s1": 0.002416666666666667,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 6
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.9171875000000002,
+   "val_viol_s1": 0.0013333333333333333,
+   "val_viol_s3": 0.008666666666666668,
+   "n_configs": 7
+  }
+ },
+ "mbv2ee_cifar10_s0_cpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9286041666666667,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0027916666666666667,
+   "n_configs": 261
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.9691,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9324166666666667,
+   "val_viol_s1": 0.0015416666666666667,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.8657,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9234166666666667,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.008166666666666668,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9691,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.9265833333333333,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 38
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.1515,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9332083333333333,
+   "val_viol_s1": 0.0017083333333333332,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 0.5369,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9218125000000001,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.007333333333333333,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.1515,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.9272916666666666,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.008083333333333333,
+   "n_configs": 43
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9282708333333333,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.005458333333333333,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9288124999999999,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00425,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9288124999999999,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.00425,
+   "n_configs": 21
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9295416666666667,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.005875000000000001,
+   "n_configs": 21
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9270625,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.009416666666666669,
+   "n_configs": 26
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9291041666666667,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.0067083333333333335,
+   "n_configs": 21
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.92875,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.0036666666666666666,
+   "n_configs": 21
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9270625,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.009416666666666669,
+   "n_configs": 27
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.5,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.9255416666666667,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.004791666666666667,
+   "n_configs": 48
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.9189375000000001,
+   "val_viol_s1": 0.002416666666666667,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 6
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.9183125,
+   "val_viol_s1": 0.0013333333333333333,
+   "val_viol_s3": 0.008666666666666668,
+   "n_configs": 7
+  }
+ },
+ "mbv2ee_cifar10_s2_cpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9263125,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.002625,
+   "n_configs": 267
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9286249999999999,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.8398,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9218333333333333,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.00675,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9433,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9242708333333334,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.007791666666666666,
+   "n_configs": 39
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.2157,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9287083333333332,
+   "val_viol_s1": 0.0011666666666666668,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 0.4726,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9213125,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.009833333333333333,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.2799,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.924375,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.0075,
+   "n_configs": 44
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9267708333333333,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.006124999999999999,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9278125,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.003916666666666666,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9278125,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.003916666666666666,
+   "n_configs": 19
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9271666666666668,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.003958333333333334,
+   "n_configs": 18
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9274166666666668,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.006208333333333334,
+   "n_configs": 24
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9262916666666666,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0031666666666666666,
+   "n_configs": 22
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.927625,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.004625000000000001,
+   "n_configs": 18
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.9263333333333335,
+   "val_viol_s1": 0.0,
+   "val_viol_s3": 0.0031666666666666666,
+   "n_configs": 27
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.0,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.9240833333333334,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.008416666666666668,
+   "n_configs": 37
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.9169791666666668,
+   "val_viol_s1": 0.002416666666666667,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 6
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.9188958333333334,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.007541666666666666,
+   "n_configs": 7
+  }
+ },
+ "res18ee_cifar100_s1_gpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9174,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7375208333333334,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.0035,
+   "n_configs": 290
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.7622,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.738375,
+   "val_viol_s1": 0.005458333333333333,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.7104,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7263541666666667,
+   "val_viol_s1": 0.0007499999999999999,
+   "val_viol_s3": 0.009166666666666665,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.7622,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7339791666666667,
+   "val_viol_s1": 0.0005833333333333333,
+   "val_viol_s3": 0.005208333333333333,
+   "n_configs": 40
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.9453,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7321666666666666,
+   "val_viol_s1": 0.0050416666666666665,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 1.0737,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7210833333333332,
+   "val_viol_s1": 0.0006666666666666666,
+   "val_viol_s3": 0.008583333333333333,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.4314,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7315416666666666,
+   "val_viol_s1": 0.0007500000000000001,
+   "val_viol_s3": 0.004333333333333334,
+   "n_configs": 32
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7365625000000001,
+   "val_viol_s1": 0.0004583333333333334,
+   "val_viol_s3": 0.006166666666666667,
+   "n_configs": 18
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7245416666666666,
+   "val_viol_s1": 0.0006666666666666666,
+   "val_viol_s3": 0.004333333333333334,
+   "n_configs": 20
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7354791666666668,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.009125000000000001,
+   "n_configs": 15
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7264166666666667,
+   "val_viol_s1": 0.0005833333333333334,
+   "val_viol_s3": 0.00925,
+   "n_configs": 15
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7356875,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.006208333333333333,
+   "n_configs": 20
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7367916666666666,
+   "val_viol_s1": 0.0005416666666666668,
+   "val_viol_s3": 0.006208333333333333,
+   "n_configs": 18
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7372500000000001,
+   "val_viol_s1": 0.0005416666666666666,
+   "val_viol_s3": 0.004916666666666666,
+   "n_configs": 18
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7362083333333334,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.005333333333333333,
+   "n_configs": 22
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.9,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7328749999999999,
+   "val_viol_s1": 0.003583333333333333,
+   "val_viol_s3": 0.006125000000000001,
+   "n_configs": 24
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7346875,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.004875,
+   "n_configs": 3
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7222499999999998,
+   "val_viol_s1": 0.003833333333333333,
+   "val_viol_s3": 0.008166666666666668,
+   "n_configs": 3
+  }
+ },
+ "res18ee_cifar100_s0_gpu": {
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9433,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7332708333333334,
+   "val_viol_s1": 0.000875,
+   "val_viol_s3": 0.0047083333333333335,
+   "n_configs": 299
+  },
+  "SDN": {
+   "params": {
+    "theta": 0.788,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7287500000000001,
+   "val_viol_s1": 0.00875,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.6846,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7171666666666666,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.009833333333333333,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.8915,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7293541666666666,
+   "val_viol_s1": 0.0007499999999999999,
+   "val_viol_s3": 0.004166666666666667,
+   "n_configs": 41
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.8168,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7242916666666667,
+   "val_viol_s1": 0.00975,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 1.2022,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7014791666666667,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.008166666666666668,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.4314,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7284791666666667,
+   "val_viol_s1": 0.0009166666666666666,
+   "val_viol_s3": 0.0047083333333333335,
+   "n_configs": 33
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7352916666666666,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.005875000000000001,
+   "n_configs": 19
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7332708333333334,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.009333333333333334,
+   "n_configs": 15
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7236666666666668,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.006124999999999999,
+   "n_configs": 19
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.72525,
+   "val_viol_s1": 0.0004166666666666667,
+   "val_viol_s3": 0.008958333333333334,
+   "n_configs": 15
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.734625,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.005958333333333334,
+   "n_configs": 20
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.739125,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.005458333333333333,
+   "n_configs": 19
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7361666666666667,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.005708333333333333,
+   "n_configs": 19
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7342916666666667,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.005583333333333333,
+   "n_configs": 22
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.8,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.72775,
+   "val_viol_s1": 0.004875,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 25
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7319583333333334,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.004875,
+   "n_configs": 3
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7195416666666667,
+   "val_viol_s1": 0.003833333333333333,
+   "val_viol_s3": 0.008166666666666668,
+   "n_configs": 3
+  }
+ },
+ "mbv2ee_cifar100_s0_gpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.788,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7207916666666666,
+   "val_viol_s1": 0.007583333333333333,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.5811,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7003333333333334,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.007791666666666666,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.9174,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7221250000000001,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.00375,
+   "n_configs": 56
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 1.6,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7256666666666667,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.005583333333333333,
+   "n_configs": 374
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.8168,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7157916666666666,
+   "val_viol_s1": 0.0075,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 1.3307,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.6876041666666667,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.008749999999999999,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.4314,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7215833333333334,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.003833333333333333,
+   "n_configs": 42
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7273541666666667,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 15
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7235,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.008916666666666665,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7284375,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.0053750000000000004,
+   "n_configs": 21
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7184166666666666,
+   "val_viol_s1": 0.00125,
+   "val_viol_s3": 0.006375,
+   "n_configs": 22
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7276250000000001,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.0067916666666666655,
+   "n_configs": 23
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7296666666666667,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.004666666666666666,
+   "n_configs": 22
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.002,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7275833333333334,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.006833333333333333,
+   "n_configs": 25
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.005,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7298749999999999,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.005208333333333333,
+   "n_configs": 21
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.9,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7221041666666667,
+   "val_viol_s1": 0.0028333333333333335,
+   "val_viol_s3": 0.006583333333333333,
+   "n_configs": 33
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7202083333333333,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 4
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7129583333333334,
+   "val_viol_s1": 0.0026666666666666666,
+   "val_viol_s3": 0.0085,
+   "n_configs": 4
+  }
+ },
+ "mbv2ee_cifar100_s1_gpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.788,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7234166666666666,
+   "val_viol_s1": 0.009166666666666667,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.5811,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7052708333333332,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.008666666666666665,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.8139,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7240000000000001,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.007458333333333333,
+   "n_configs": 56
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.8657,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7281666666666667,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.00425,
+   "n_configs": 378
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.8168,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7237083333333333,
+   "val_viol_s1": 0.009416666666666667,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 1.3307,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.6931250000000001,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.009458333333333332,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.303,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7239374999999999,
+   "val_viol_s1": 0.0009166666666666666,
+   "val_viol_s3": 0.00425,
+   "n_configs": 43
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7207499999999999,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.0095,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7274375000000001,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.009166666666666665,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7298125,
+   "val_viol_s1": 0.0005416666666666668,
+   "val_viol_s3": 0.008833333333333332,
+   "n_configs": 22
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7194166666666667,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.005625000000000001,
+   "n_configs": 23
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7288749999999999,
+   "val_viol_s1": 0.0005416666666666666,
+   "val_viol_s3": 0.006375,
+   "n_configs": 24
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7318125000000001,
+   "val_viol_s1": 0.0005416666666666666,
+   "val_viol_s3": 0.005125,
+   "n_configs": 22
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.002,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7285208333333334,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.0075,
+   "n_configs": 25
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7316458333333333,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.005,
+   "n_configs": 22
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.8,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7223541666666667,
+   "val_viol_s1": 0.0040416666666666665,
+   "val_viol_s3": 0.005291666666666667,
+   "n_configs": 35
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7218333333333332,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 4
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7151458333333333,
+   "val_viol_s1": 0.0026666666666666666,
+   "val_viol_s3": 0.008458333333333333,
+   "n_configs": 4
+  }
+ },
+ "mbv2ee_cifar100_s2_gpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.7104,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.72525,
+   "val_viol_s1": 0.0045,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.5552,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7045208333333334,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.008833333333333334,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.8915,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7236041666666667,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.004,
+   "n_configs": 58
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9433,
+    "beta": 1.6,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7263333333333334,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.005666666666666667,
+   "n_configs": 385
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.8168,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7227083333333333,
+   "val_viol_s1": 0.009416666666666669,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 1.4591,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.6895625000000001,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.007291666666666666,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.4314,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7225625,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.004,
+   "n_configs": 43
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7233333333333333,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.009791666666666666,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7307708333333333,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.006583333333333333,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7312916666666666,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.0067916666666666655,
+   "n_configs": 21
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7160833333333333,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.005583333333333333,
+   "n_configs": 22
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7312291666666666,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.0077083333333333335,
+   "n_configs": 23
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7310833333333333,
+   "val_viol_s1": 0.0003333333333333333,
+   "val_viol_s3": 0.008291666666666668,
+   "n_configs": 26
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7298749999999999,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.004416666666666667,
+   "n_configs": 22
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7321249999999999,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.0065,
+   "n_configs": 21
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.0,
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7212291666666667,
+   "val_viol_s1": 0.0022083333333333334,
+   "val_viol_s3": 0.004083333333333334,
+   "n_configs": 35
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7208125,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.004916666666666667,
+   "n_configs": 4
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.3
+   },
+   "feasible": true,
+   "val_acc": 0.7110624999999998,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.006458333333333333,
+   "n_configs": 4
+  }
+ },
+ "mbv2ee_cifar100_s0_cpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.7104,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7149166666666668,
+   "val_viol_s1": 0.008125,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.4,
+    "eta": 0.0
+   },
+   "feasible": false,
+   "val_worst_viol": 0.010916666666666667,
+   "val_acc": 0.6407708333333334,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.788,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7122291666666666,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.005333333333333333,
+   "n_configs": 137
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 1.0737,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7042083333333333,
+   "val_viol_s1": 0.0077083333333333335,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 2.1014,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.6122708333333334,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.007791666666666666,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.5599,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.71125,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.0062499999999999995,
+   "n_configs": 94
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.15,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7122291666666666,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.009416666666666665,
+   "n_configs": 15
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.2,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7040000000000001,
+   "val_viol_s1": 0.00041666666666666675,
+   "val_viol_s3": 0.009291666666666665,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7202083333333333,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.008291666666666668,
+   "n_configs": 43
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7087708333333333,
+   "val_viol_s1": 0.0005416666666666668,
+   "val_viol_s3": 0.0075,
+   "n_configs": 45
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7217708333333334,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.009583333333333334,
+   "n_configs": 43
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7219375000000001,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.008708333333333334,
+   "n_configs": 43
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7194583333333333,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.007583333333333333,
+   "n_configs": 56
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.1,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7193333333333333,
+   "val_viol_s1": 8.333333333333333e-05,
+   "val_viol_s3": 0.008166666666666668,
+   "n_configs": 65
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 3.2,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7171249999999999,
+   "val_viol_s1": 0.0005833333333333334,
+   "val_viol_s3": 0.008375,
+   "n_configs": 874
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.70675,
+   "val_viol_s1": 0.002416666666666667,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 6
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.0,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7131249999999999,
+   "val_viol_s1": 0.0007916666666666666,
+   "val_viol_s3": 0.005291666666666667,
+   "n_configs": 64
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7038541666666666,
+   "val_viol_s1": 0.0012916666666666667,
+   "val_viol_s3": 0.008666666666666668,
+   "n_configs": 7
+  }
+ },
+ "mbv2ee_cifar100_s1_cpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.6587,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7159166666666668,
+   "val_viol_s1": 0.006416666666666667,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.4,
+    "eta": 0.0
+   },
+   "feasible": false,
+   "val_worst_viol": 0.010958333333333334,
+   "val_acc": 0.65475,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.8139,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7153333333333333,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.0053750000000000004,
+   "n_configs": 138
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 1.0737,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7121666666666666,
+   "val_viol_s1": 0.008791666666666666,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 2.1014,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.6312708333333333,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.009000000000000001,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.8168,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7136874999999999,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.005291666666666667,
+   "n_configs": 94
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.2,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7004583333333333,
+   "val_viol_s1": 0.0007500000000000001,
+   "val_viol_s3": 0.008916666666666666,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.15,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7095625,
+   "val_viol_s1": 0.001,
+   "val_viol_s3": 0.009083333333333334,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7200833333333333,
+   "val_viol_s1": 0.0005833333333333334,
+   "val_viol_s3": 0.009041666666666668,
+   "n_configs": 44
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7104166666666667,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.009666666666666669,
+   "n_configs": 44
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7221250000000001,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.009625,
+   "n_configs": 43
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.719125,
+   "val_viol_s1": 0.0005833333333333334,
+   "val_viol_s3": 0.009208333333333334,
+   "n_configs": 59
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7212916666666667,
+   "val_viol_s1": 0.0005,
+   "val_viol_s3": 0.008625,
+   "n_configs": 43
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7189166666666668,
+   "val_viol_s1": 4.1666666666666665e-05,
+   "val_viol_s3": 0.004958333333333333,
+   "n_configs": 66
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 3.2,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7185833333333335,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.007916666666666667,
+   "n_configs": 881
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.707375,
+   "val_viol_s1": 0.002416666666666667,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 6
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.0,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7128541666666668,
+   "val_viol_s1": 0.0010416666666666667,
+   "val_viol_s3": 0.005666666666666666,
+   "n_configs": 65
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7047916666666668,
+   "val_viol_s1": 0.0013333333333333333,
+   "val_viol_s3": 0.008666666666666668,
+   "n_configs": 7
+  }
+ },
+ "mbv2ee_cifar100_s2_cpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.6846,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7192083333333333,
+   "val_viol_s1": 0.009166666666666668,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.4,
+    "eta": 0.0
+   },
+   "feasible": false,
+   "val_worst_viol": 0.013458333333333334,
+   "val_acc": 0.6516041666666667,
+   "n_configs": 24
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 1.0737,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7130000000000001,
+   "val_viol_s1": 0.009666666666666669,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.8398,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7142291666666667,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.005999999999999999,
+   "n_configs": 140
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 2.1014,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.6271041666666667,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.009958333333333333,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.5599,
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7127916666666666,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.006375,
+   "n_configs": 97
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.2,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7044583333333333,
+   "val_viol_s1": 0.0005416666666666668,
+   "val_viol_s3": 0.008666666666666666,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.2,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7067291666666667,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.006333333333333334,
+   "n_configs": 15
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7240833333333333,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.009166666666666667,
+   "n_configs": 44
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7089791666666668,
+   "val_viol_s1": 0.00020833333333333335,
+   "val_viol_s3": 0.0077083333333333335,
+   "n_configs": 45
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7229166666666668,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.008666666666666668,
+   "n_configs": 56
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7231458333333333,
+   "val_viol_s1": 0.00025,
+   "val_viol_s3": 0.008916666666666668,
+   "n_configs": 45
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.4
+   },
+   "feasible": true,
+   "val_acc": 0.7248333333333333,
+   "val_viol_s1": 0.00016666666666666666,
+   "val_viol_s3": 0.008291666666666668,
+   "n_configs": 44
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7226875,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.009291666666666669,
+   "n_configs": 65
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.8657,
+    "beta": 1.6,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7174791666666667,
+   "val_viol_s1": 0.00037500000000000006,
+   "val_viol_s3": 0.00825,
+   "n_configs": 901
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7077708333333333,
+   "val_viol_s1": 0.002416666666666667,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 6
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 0.9,
+    "eta": 0.5
+   },
+   "feasible": true,
+   "val_acc": 0.7118125000000001,
+   "val_viol_s1": 0.0025,
+   "val_viol_s3": 0.007833333333333333,
+   "n_configs": 65
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.75
+   },
+   "feasible": true,
+   "val_acc": 0.7025833333333332,
+   "val_viol_s1": 0.000125,
+   "val_viol_s3": 0.008125,
+   "n_configs": 7
+  }
+ },
+ "res18ee_cifar100_s2_gpu": {
+  "SDN": {
+   "params": {
+    "theta": 0.7363,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.73375,
+   "val_viol_s1": 0.005125,
+   "val_viol_s3": 0.0,
+   "n_configs": 24
+  },
+  "SDN+Gpr": {
+   "params": {
+    "theta": 0.6846,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.72575,
+   "val_viol_s1": 0.000625,
+   "val_viol_s3": 0.009375,
+   "n_configs": 24
+  },
+  "SDN+G": {
+   "params": {
+    "theta": 0.8657,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7352916666666668,
+   "val_viol_s1": 0.0006666666666666666,
+   "val_viol_s3": 0.00375,
+   "n_configs": 42
+  },
+  "SDN-Q+G": {
+   "params": {
+    "theta0": 0.9691,
+    "beta": 1.6,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7382291666666667,
+   "val_viol_s1": 0.001,
+   "val_viol_s3": 0.006291666666666667,
+   "n_configs": 296
+  },
+  "BranchyNet": {
+   "params": {
+    "tau": 0.8168,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7308749999999998,
+   "val_viol_s1": 0.009000000000000001,
+   "val_viol_s3": 0.0,
+   "n_configs": 20
+  },
+  "BranchyNet+Gpr": {
+   "params": {
+    "tau": 1.2022,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7052916666666667,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.007791666666666666,
+   "n_configs": 20
+  },
+  "BranchyNet+G": {
+   "params": {
+    "tau": 0.5599,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7346041666666666,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.003541666666666667,
+   "n_configs": 34
+  },
+  "AGER-noGuard": {
+   "params": {
+    "kappa": 0.15,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7220416666666667,
+   "val_viol_s1": 0.0007916666666666666,
+   "val_viol_s3": 0.0065,
+   "n_configs": 15
+  },
+  "AGER-noHorizon": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.0
+   },
+   "feasible": true,
+   "val_acc": 0.7354583333333333,
+   "val_viol_s1": 0.0005833333333333333,
+   "val_viol_s3": 0.007166666666666666,
+   "n_configs": 15
+  },
+  "AGER-oracleTable": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7276041666666667,
+   "val_viol_s1": 0.0009583333333333333,
+   "val_viol_s3": 0.00675,
+   "n_configs": 19
+  },
+  "AGER": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7386875,
+   "val_viol_s1": 0.0007083333333333334,
+   "val_viol_s3": 0.006124999999999999,
+   "n_configs": 20
+  },
+  "AGER-noAnticip": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7374375000000001,
+   "val_viol_s1": 0.0005833333333333334,
+   "val_viol_s3": 0.006541666666666667,
+   "n_configs": 21
+  },
+  "AGER-noCalib": {
+   "params": {
+    "kappa": 0.02,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7389166666666666,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.004958333333333334,
+   "n_configs": 19
+  },
+  "AGER-fixedPrice": {
+   "params": {
+    "kappa": 0.05,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7378333333333332,
+   "val_viol_s1": 0.0002916666666666667,
+   "val_viol_s3": 0.005458333333333333,
+   "n_configs": 22
+  },
+  "AGER-margin": {
+   "params": {
+    "kappa": 0.01,
+    "eta": 0.1
+   },
+   "feasible": true,
+   "val_acc": 0.7387083333333333,
+   "val_viol_s1": 0.000875,
+   "val_viol_s3": 0.0067083333333333335,
+   "n_configs": 20
+  },
+  "SPINN+G": {
+   "params": {
+    "u": 1.0,
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7323333333333334,
+   "val_viol_s1": 0.002916666666666667,
+   "val_viol_s3": 0.004291666666666667,
+   "n_configs": 25
+  },
+  "Edgent+G": {
+   "params": {
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7372916666666666,
+   "val_viol_s1": 0.0004583333333333333,
+   "val_viol_s3": 0.004875,
+   "n_configs": 3
+  },
+  "DQN+G": {
+   "params": {
+    "eta": 0.2
+   },
+   "feasible": true,
+   "val_acc": 0.7189791666666667,
+   "val_viol_s1": 0.0008333333333333334,
+   "val_viol_s3": 0.007791666666666666,
+   "n_configs": 3
+  }
+ }
+}

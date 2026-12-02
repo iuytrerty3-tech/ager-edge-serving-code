@@ -1,0 +1,42 @@
+{
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "seed": 0,
+  "epochs": 60,
+  "batch": 256,
+  "lr": 0.1,
+  "wd": 0.0005,
+  "exit_loss_w": [
+    0.5,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "split_seed": 1234,
+  "val_acc": [
+    0.3714,
+    0.5242,
+    0.5768,
+    0.5817
+  ],
+  "test_acc": [
+    0.3693,
+    0.5178,
+    0.5634,
+    0.5712
+  ],
+  "params": 2582816,
+  "macs_per_exit": [
+    38056960,
+    50103296,
+    69338112,
+    98050048
+  ],
+  "train_time_s": 2699.218774318695,
+  "env": {
+    "python": "3.13.6",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU"
+  }
+}
