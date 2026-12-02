@@ -47,8 +47,8 @@ for b in (0, 1, 2):
         accs.append(json.load(open(p))["test_acc"])
 if accs:
     a = 100 * np.mean(accs, 0)
-    fills["\\TINCURVE"] = (f"{a[3]-a[0]:.1f}\\,pp from exit 1 to exit 4 "
-                          f"({a[0]:.1f}\\% to {a[3]:.1f}\\%)")
+    fills["\\TINCURVE"] = (f"{a[3]-a[0]:.1f} points from exit 1, at "
+                          f"{a[0]:.1f}\\%, to exit 4, at {a[3]:.1f}\\%")
 
 # ---- accuracy statement: AGER vs SDN-Q+G on the GPU datasets
 diffs = []
@@ -91,7 +91,7 @@ for s in ("S3", "S4"):
         g.append(100 * (md["AGER"]["acc"]["mean"]
                         - md["AGER-noAnticip"]["acc"]["mean"]))
 if g:
-    v = f"{np.mean(g):.2f}".rstrip("0").rstrip(".")
+    v = pct_range(g, 2)
     fills["@ANTICIPGAIN@"] = v
     fills["\\NOANTICIP"] = v
 

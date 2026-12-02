@@ -1,0 +1,642 @@
+[
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S1",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 92.941,
+  "ager_e": 65.6606085718942,
+  "dacc": -0.09916684704930345,
+  "dener": -5.64260201464053
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S1",
+  "baseline": "SDN+G",
+  "ager_acc": 92.941,
+  "ager_e": 65.6606085718942,
+  "dacc": -0.1085187728947612,
+  "dener": -5.90265441907124
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S1",
+  "baseline": "SPINN+G",
+  "ager_acc": 92.941,
+  "ager_e": 65.6606085718942,
+  "dacc": null,
+  "dener": 9.883627563964348
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S1",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 92.941,
+  "ager_e": 65.6606085718942,
+  "dacc": -0.10820020637505312,
+  "dener": -5.047325364599942
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S2",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 92.88883333333332,
+  "ager_e": 63.80687701838196,
+  "dacc": -0.10247524883864045,
+  "dener": -4.808385442284724
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S2",
+  "baseline": "SDN+G",
+  "ager_acc": 92.88883333333332,
+  "ager_e": 63.80687701838196,
+  "dacc": -0.1165297213639449,
+  "dener": -5.119618431392059
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S2",
+  "baseline": "SPINN+G",
+  "ager_acc": 92.88883333333332,
+  "ager_e": 63.80687701838196,
+  "dacc": null,
+  "dener": 7.4410443075233035
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S2",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 92.88883333333332,
+  "ager_e": 63.80687701838196,
+  "dacc": -0.09443395567448887,
+  "dener": -4.480029341883673
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S3",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 92.82449999999999,
+  "ager_e": 62.64431709495841,
+  "dacc": -0.1235544753096618,
+  "dener": -5.203220506448314
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S3",
+  "baseline": "SDN+G",
+  "ager_acc": 92.82449999999999,
+  "ager_e": 62.64431709495841,
+  "dacc": -0.10947519018940088,
+  "dener": -5.109473634230977
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S3",
+  "baseline": "SPINN+G",
+  "ager_acc": 92.82449999999999,
+  "ager_e": 62.64431709495841,
+  "dacc": null,
+  "dener": 15.017388285150734
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S3",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 92.82449999999999,
+  "ager_e": 62.64431709495841,
+  "dacc": -0.09723558665732934,
+  "dener": -4.505859366146114
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S4",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 92.83133333333332,
+  "ager_e": 63.86526151861985,
+  "dacc": -0.1171461204673041,
+  "dener": -5.960134205754686
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S4",
+  "baseline": "SDN+G",
+  "ager_acc": 92.83133333333332,
+  "ager_e": 63.86526151861985,
+  "dacc": -0.056900598487141796,
+  "dener": -4.601364847223399
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S4",
+  "baseline": "SPINN+G",
+  "ager_acc": 92.83133333333332,
+  "ager_e": 63.86526151861985,
+  "dacc": null,
+  "dener": 16.8971217839748
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar10",
+  "scenario": "S4",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 92.83133333333332,
+  "ager_e": 63.86526151861985,
+  "dacc": -0.06669560783055806,
+  "dener": -4.197058337867688
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 72.29066666666665,
+  "ager_e": 82.89728824095248,
+  "dacc": 0.5894345791783717,
+  "dener": 12.580169012294306
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "SDN+G",
+  "ager_acc": 72.29066666666665,
+  "ager_e": 82.89728824095248,
+  "dacc": 0.52121363751223,
+  "dener": 15.677106854139765
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "SPINN+G",
+  "ager_acc": 72.29066666666665,
+  "ager_e": 82.89728824095248,
+  "dacc": 1.288770307590248,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 72.29066666666665,
+  "ager_e": 82.89728824095248,
+  "dacc": 1.236093727326959,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 72.12383333333334,
+  "ager_e": 81.65230197662511,
+  "dacc": 0.6148018202551508,
+  "dener": 11.794105828957058
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "SDN+G",
+  "ager_acc": 72.12383333333334,
+  "ager_e": 81.65230197662511,
+  "dacc": 0.565804100869638,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "SPINN+G",
+  "ager_acc": 72.12383333333334,
+  "ager_e": 81.65230197662511,
+  "dacc": 2.5565504571102404,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 72.12383333333334,
+  "ager_e": 81.65230197662511,
+  "dacc": 1.3066358345202644,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 71.48800000000001,
+  "ager_e": 80.32313604408778,
+  "dacc": 0.46749486267753104,
+  "dener": 10.443833212665599
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "SDN+G",
+  "ager_acc": 71.48800000000001,
+  "ager_e": 80.32313604408778,
+  "dacc": 0.5470195587115811,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "SPINN+G",
+  "ager_acc": 71.48800000000001,
+  "ager_e": 80.32313604408778,
+  "dacc": null,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 71.48800000000001,
+  "ager_e": 80.32313604408778,
+  "dacc": 1.2565332206193824,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 71.58983333333333,
+  "ager_e": 81.20534301007096,
+  "dacc": 0.42766967790385246,
+  "dener": 11.046471127795332
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "SDN+G",
+  "ager_acc": 71.58983333333333,
+  "ager_e": 81.20534301007096,
+  "dacc": 0.5812727114829497,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "SPINN+G",
+  "ager_acc": 71.58983333333333,
+  "ager_e": 81.20534301007096,
+  "dacc": null,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 71.58983333333333,
+  "ager_e": 81.20534301007096,
+  "dacc": 1.2453839818114099,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S1",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 57.536,
+  "ager_e": 104.56845090696876,
+  "dacc": 0.7136388726039056,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S1",
+  "baseline": "SDN+G",
+  "ager_acc": 57.536,
+  "ager_e": 104.56845090696876,
+  "dacc": 0.5417564895605076,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S1",
+  "baseline": "SPINN+G",
+  "ager_acc": 57.536,
+  "ager_e": 104.56845090696876,
+  "dacc": 1.1464737626396326,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S1",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 57.536,
+  "ager_e": 104.56845090696876,
+  "dacc": 1.2439727534654055,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S2",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 57.253,
+  "ager_e": 102.0445476749287,
+  "dacc": 0.796659006252709,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S2",
+  "baseline": "SDN+G",
+  "ager_acc": 57.253,
+  "ager_e": 102.0445476749287,
+  "dacc": 0.6096956989094848,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S2",
+  "baseline": "SPINN+G",
+  "ager_acc": 57.253,
+  "ager_e": 102.0445476749287,
+  "dacc": 1.4701173676183954,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S2",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 57.253,
+  "ager_e": 102.0445476749287,
+  "dacc": 1.4196784343132873,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S3",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 56.248999999999995,
+  "ager_e": 99.70276579750733,
+  "dacc": 0.5791410341351666,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S3",
+  "baseline": "SDN+G",
+  "ager_acc": 56.248999999999995,
+  "ager_e": 99.70276579750733,
+  "dacc": 0.6004408526542937,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S3",
+  "baseline": "SPINN+G",
+  "ager_acc": 56.248999999999995,
+  "ager_e": 99.70276579750733,
+  "dacc": null,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S3",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 56.248999999999995,
+  "ager_e": 99.70276579750733,
+  "dacc": 1.2524925392381814,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S4",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 56.55516666666666,
+  "ager_e": 101.7716221222778,
+  "dacc": 0.6175824614784609,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S4",
+  "baseline": "SDN+G",
+  "ager_acc": 56.55516666666666,
+  "ager_e": 101.7716221222778,
+  "dacc": 0.6450439080389447,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S4",
+  "baseline": "SPINN+G",
+  "ager_acc": 56.55516666666666,
+  "ager_e": 101.7716221222778,
+  "dacc": null,
+  "dener": null
+ },
+ {
+  "arch": "mbv2ee64",
+  "dataset": "tinyimagenet",
+  "scenario": "S4",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 56.55516666666666,
+  "ager_e": 101.7716221222778,
+  "dacc": 1.2071891319401007,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 73.02199999999999,
+  "ager_e": 64.4246007570889,
+  "dacc": 0.506037055171149,
+  "dener": 17.110700436661052
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "SDN+G",
+  "ager_acc": 73.02199999999999,
+  "ager_e": 64.4246007570889,
+  "dacc": 0.4068889507490292,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "SPINN+G",
+  "ager_acc": 73.02199999999999,
+  "ager_e": 64.4246007570889,
+  "dacc": 1.116417811165904,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S1",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 73.02199999999999,
+  "ager_e": 64.4246007570889,
+  "dacc": 0.9640654522429015,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 72.8095,
+  "ager_e": 62.763311084837525,
+  "dacc": 0.5567024534501308,
+  "dener": 17.554478445014432
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "SDN+G",
+  "ager_acc": 72.8095,
+  "ager_e": 62.763311084837525,
+  "dacc": 0.5133929854300834,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "SPINN+G",
+  "ager_acc": 72.8095,
+  "ager_e": 62.763311084837525,
+  "dacc": 2.752780051751613,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S2",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 72.8095,
+  "ager_e": 62.763311084837525,
+  "dacc": 1.0971304632726997,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 71.85183333333333,
+  "ager_e": 60.5665695866692,
+  "dacc": 0.27230899011284615,
+  "dener": 6.427642201406281
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "SDN+G",
+  "ager_acc": 71.85183333333333,
+  "ager_e": 60.5665695866692,
+  "dacc": 0.46450335185985736,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "SPINN+G",
+  "ager_acc": 71.85183333333333,
+  "ager_e": 60.5665695866692,
+  "dacc": null,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S3",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 71.85183333333333,
+  "ager_e": 60.5665695866692,
+  "dacc": 1.0073209809087103,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "SDN-Q+G",
+  "ager_acc": 72.12216666666666,
+  "ager_e": 62.33885412453394,
+  "dacc": 0.27097220210999806,
+  "dener": 7.297191084468491
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "SDN+G",
+  "ager_acc": 72.12216666666666,
+  "ager_e": 62.33885412453394,
+  "dacc": 0.42116734881937345,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "SPINN+G",
+  "ager_acc": 72.12216666666666,
+  "ager_e": 62.33885412453394,
+  "dacc": null,
+  "dener": null
+ },
+ {
+  "arch": "res18ee",
+  "dataset": "cifar100",
+  "scenario": "S4",
+  "baseline": "BranchyNet+G",
+  "ager_acc": 72.12216666666666,
+  "ager_e": 62.33885412453394,
+  "dacc": 0.9469219982232269,
+  "dener": null
+ }
+]

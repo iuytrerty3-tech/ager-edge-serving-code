@@ -32,6 +32,10 @@ the scripts below; no number is entered by hand.
 - `experiments/live_serve.py`: the live end-to-end GPU server (real
   device-host synchronisation at every gate read, controller in the loop,
   board power streamed from nvidia-smi).
+- `experiments/run_isoenergy.py`, `experiments/analyze_isoenergy.py`,
+  `experiments/gen_isoenergy.py`: the matched-energy comparison
+  (accuracy--energy sweeps of AGER and the threshold policies on the
+  evaluation traces; Fig. 6 and Supplementary Table S6 of the paper).
 - `experiments/gen_report_r1.py`: rebuilds every figure and table of the
   paper; `experiments/fill_values.py` computes the numbers quoted in the
   text. Both write to the folder given by the environment variable
@@ -69,6 +73,10 @@ python experiments/eval_r1.py
 # 4. figures, tables and quoted numbers
 python experiments/gen_report_r1.py --timeline
 python experiments/fill_values.py
+# 5. matched-energy comparison (Fig. 6, Supplementary Table S6)
+python experiments/run_isoenergy.py
+python experiments/analyze_isoenergy.py
+python experiments/gen_isoenergy.py
 ```
 
 ### Live server (optional; NVIDIA GPU with nvidia-smi)

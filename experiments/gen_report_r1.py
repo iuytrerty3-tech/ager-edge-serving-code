@@ -945,10 +945,10 @@ def hyper_table(fh):
                 es.add(round(float(e["params"]["eta"]), 4))
         if not ks:
             continue
-        f = lambda s: (f"{min(s):g}" if len(s) == 1 else
-                       "\\{" + ",".join(f"{v:g}" for v in sorted(s)) + "\\}")
-        tex(fh, f"\\multicolumn{{2}}{{l}}{{{lab}}} & $\\kappa\\in{f(ks)}$,"
-                f" $\\eta\\in{f(es)}$\\\\")
+        f = lambda s: (f"={min(s):g}" if len(s) == 1 else
+                       "\\in\\{" + ",".join(f"{v:g}" for v in sorted(s)) + "\\}")
+        tex(fh, f"\\multicolumn{{2}}{{l}}{{{lab}}} & $\\kappa{f(ks)}$,"
+                f" $\\eta{f(es)}$\\\\")
     tex(fh, "\\bottomrule\\end{tabular}")
     tex(fh, "\\footnotetext{Validation traces use seeds 1000--1002 (S1) and"
             " 1500--1502 (S3) with 8{,}000 requests, disjoint from the ten"
